@@ -4,14 +4,8 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.0.2
-First official release.
+First official release of the Shotgun Flame integration.
 
-This resolves a number of bugs and issues, primarily in the engine startup logic.
-
-- Now exclusively uses `/usr/discreet/Python-2.6.9`
-- Added more complex three step startup
-- Library path adjustments to point the boot script to the correct version of PySide
-- Updated wiretap APIs that work with `/usr/discreet/Python-2.6.9`
 
 
 

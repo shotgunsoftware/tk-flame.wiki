@@ -1,4 +1,3 @@
-
 ## Installation
 
 The Flame Engine relies on new integration hooks that were added in Flame 2015 Extension 2.  This version (or newer) of Flame *must* be used in order for the Toolkit Flame Engine to function.  For more info on Flame 2015 Extension 2 (including how to get it), reach out to [Flame Support](http://knowledge.autodesk.com/search-result/caas/sfdcarticles/sfdcarticles/Contacting-Autodesk-Flame-or-Smoke-Customer-Support.html).
@@ -17,10 +16,10 @@ The simplest way to get started with the Flame Engine is to set up a new test pr
 <img src='images/select_config.png' class='drop-shadow'>
 </center>
 
-3: Paste in the following URL
+3: Paste in the following URL: https://github.com/shotgunsoftware/tk-config-flame.git
 
 <center>
-<img src='images/select_config.png' class='drop-shadow'>
+<img src='images/git_url.png' class='drop-shadow'>
 </center>
 
 4: Complete the rest of the setup:

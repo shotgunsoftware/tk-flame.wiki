@@ -1,6 +1,6 @@
 Documentation coming soon!
 
-<iframe src="//player.vimeo.com/video/109643850" width="500" height="313" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe> <p>flame integration v1 from <a href="http://vimeo.com/sgvideo007">The Shotgun Team</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+<iframe src="//player.vimeo.com/video/109643850" width="500" height="313" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 
 ## Supported Versions
 

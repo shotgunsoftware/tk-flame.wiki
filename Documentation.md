@@ -53,10 +53,27 @@ If set to `True`, the project creation UI will appear.  If `False`, the Flame pr
 By default this is set to 'localhost', but it can be overridden if desired.
 
 `get_project_name`
-By default this is set to the same value as the Shotgun project, but it too can be overridden if desired.
+By default this is set to the same value as the Shotgun project, but it can be overridden if desired.
 
 `get_volume`
+By default this is set to the first available storage, but it can be overridden if desired.
 
+`get_workspace`
+By default Flame will create a default workspace according to its standard workspace creation logic, but it can be overridden if desired.
+
+`get_user`
+This will try to associate the user logged into the Flame machine with a user in Shotgun.
+
+`get_project_settings`
+This is where the main Flame settings are configured and the hook helps build the Flame project XML stream.  The following parameters *must* be supplied:
+
+* FrameWidth (e.g. "1280")
+* FrameHeight (e.g. "1080")
+* FrameDepth (16-bit fp, 12-bit, 12-bit u, 10-bit, 8-bit) 
+* FieldDominance (PROGRESSIVE, FIELD_1, FIELD_2)
+* AspectRatio (4:3, 16:9, or floating point value as string)
+
+For more info 
 
 ## Links
 

@@ -38,6 +38,6 @@ The simplest way to get started with the Flame Engine is to set up a new test pr
 
 Talk about hooks
 
-## Flame Hooks
+## Links
 
 Link to Flame docs goes here.

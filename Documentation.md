@@ -1,6 +1,6 @@
 Documentation coming soon!
 
-![MyVideo](https://vimeo.com/109643850)
+[[vimeo-{109643850}]]
 
 ## Supported Versions
 

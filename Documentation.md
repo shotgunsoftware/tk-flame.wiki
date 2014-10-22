@@ -44,7 +44,19 @@ When Flame is launched via Shotgun for the first time, a Flame project creation 
 <img src='images/flame_project.png' class='drop-shadow'>
 </center>
 
-But with the Shotgun integration, the settings can be pre-populated with pipeline-friendly values, helping artists get the right options without having to think about it.  The defaults can be customized via the `project_setup_hook`
+But with the Shotgun integration, the settings can be pre-populated with pipeline-friendly values, helping artists quickly get the right thing without having to think about it.  The defaults can be customized via the `project_setup_hook`, which supports the following options:
+
+`use_project_settings_ui`
+If set to `True`, the project creation UI will appear.  If `False`, the Flame project will automatically be created based on the rest of the defaults in the hook.
+
+`get_server_hostname`
+By default this is set to 'localhost', but it can be overridden if desired.
+
+`get_project_name`
+By default this is set to the same value as the Shotgun project, but it too can be overridden if desired.
+
+`get_volume`
+
 
 ## Links
 

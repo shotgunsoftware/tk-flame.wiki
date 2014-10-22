@@ -7,6 +7,7 @@ questions about a particular release, don't hesitate to contact our support team
 First official release.
 
 This resolves a number of bugs and issues, primarily in the engine startup logic.
+
 - Now exclusively uses `/usr/discreet/Python-2.6.9`
 - Added more complex three step startup
 - Library path adjustments to point the boot script to the correct version of PySide

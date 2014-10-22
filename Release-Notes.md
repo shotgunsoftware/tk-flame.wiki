@@ -3,51 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v0.6.0
-Added project setup UI
+# v1.0.0
+First official release.
 
-# v0.5.0
-Added method to access the global timecode offset.
-
-# v0.4.0
-Added support for the batchhook interface, allowing apps to hook into batch processing.
-
-# v0.3.2
-Improved multi-host processing support.
-
-# v0.3.1
-Updated logos to match latest official ones.
-
-# v0.3.0
-Added support for Flare.
-
-# v0.2.0
-Improved backburner submission. First release off master branch.
-
-# v0.1.2
-Added flags to hide wait cursor (fish cursor) during UI input.
-
-# v0.1.1
-Improved backburner support.
-
-# v0.1.0
-Refactored version.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+This resolves a number of bugs and issues, primarily in the engine startup logic.
+- Now exclusively uses `/usr/discreet/Python-2.6.9`
+- Added more complex three step startup
+- Library path adjustments to point the boot script to the correct version of PySide
+- Updated wiretap APIs that work with `/usr/discreet/Python-2.6.9`
 

@@ -38,9 +38,13 @@ The simplest way to get started with the Flame Engine is to set up a new test pr
 
 The Flame Engine also helps associate the Shotgun project with a Flame project, and creates it if need be.  This is key to the integration, as it ensures data from Flame gets associated with the right things in Shotgun.  As an added feature, the Flame engine provides functionality for managing the naming conventions of Flame projects as well as the other various settings for the project.
 
+When Flame is launched via Shotgun for the first time, a Flame project creation UI will appear that lets the artist edit the usual settings from the standard Flame project creation screen:
+
 <center>
 <img src='images/flame_project.png' class='drop-shadow'>
 </center>
+
+But with the Shotgun integration, the settings can be pre-populated with pipeline-friendly values, helping artists get the right options without having to think about it.  The defaults can be customized via the `project_setup_hook`
 
 ## Links
 

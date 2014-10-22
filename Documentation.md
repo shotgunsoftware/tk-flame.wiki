@@ -1,3 +1,5 @@
+For a quick tech walkthrough of the Flame integration and overall Shotgun integration, please see the following video:
+
 MANNE VIDEO GOES HERE
 
 <iframe src="//player.vimeo.com/video/109643850" width="500" height="313" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
@@ -73,8 +75,10 @@ This is where the main Flame settings are configured and the hook helps build th
 * FieldDominance (PROGRESSIVE, FIELD_1, FIELD_2)
 * AspectRatio (4:3, 16:9, or floating point value as string)
 
-For more info 
+Proxy settings can also be supplied.  For more info, see the [Autodesk Wiretap SDK docs](http://images.autodesk.com/adsk/files/wiretap2011_sdk_guide.pdf)!
 
-## Links
+To view the entire codebase for the project_setup hook, please see our [Github repo for the Flame Engine](https://github.com/shotgunsoftware/tk-flame/blob/master/hooks/project_startup.py). 
+
+## Flame Hooks
 
 Link to Flame docs goes here.

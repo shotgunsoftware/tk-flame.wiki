@@ -1,6 +1,5 @@
 
 
-
 ## Installation
 
 The Flame Engine relies on new integration hooks that were added in Flame 2015 Extension 2.  This version (or newer) of Flame *must* be used in order for the Toolkit Flame Engine to function.  For more info on Flame 2015 Extension 2 (including how to get it), reach out to [Flame Support](http://knowledge.autodesk.com/search-result/caas/sfdcarticles/sfdcarticles/Contacting-Autodesk-Flame-or-Smoke-Customer-Support.html).
@@ -73,7 +72,3 @@ This is where the main Flame settings are configured and the hook helps build th
 Proxy settings can also be supplied.  For more info, see the [Autodesk Wiretap SDK docs](http://images.autodesk.com/adsk/files/wiretap2011_sdk_guide.pdf)!
 
 To view the entire codebase for the project_setup hook, please see our [Github repo for the Flame Engine](https://github.com/shotgunsoftware/tk-flame/blob/master/hooks/project_startup.py). 
-
-## Flame Hooks
-
-Link to Flame docs goes here.

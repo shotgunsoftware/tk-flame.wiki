@@ -34,9 +34,9 @@ The simplest way to get started with the Flame Engine is to set up a new test pr
 <img src='images/flame_launcher.png' class='drop-shadow'>
 </center>
 
-## Project Setup
+## Flame Project Setup
 
-Talk about hooks
+The Flame Engine also helps associate the Shotgun project with a Flame project, and creates it if need be.  This is key to the integration, as it ensures data from Flame gets associated with the right things in Shotgun.  As an added feature, the Flame engine provides functionality for managing the naming conventions of Flame projects as well as the other various settings for the project.
 
 ## Links
 

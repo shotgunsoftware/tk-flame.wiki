@@ -8,7 +8,13 @@ The Flame Engine relies on new integration hooks that were added in Flame 2015 E
 
 ## Installation
 
-The simplest way to get started with the Flame Engine is to set up a new test project with our example pipeline configuration.  Since the Flame Engine is new and in rapid development, the example configuration is being kept in Github, rather than the Toolkit App Store (where the standard default configuration lives, for example).
+The simplest way to get started with the Flame Engine is to set up a new test project with our example pipeline configuration.  Since the Flame Engine is new and in rapid development, the example configuration is being kept in Github, rather than the Toolkit App Store (where the standard default configuration lives, for example).  Installation is easy and can be done entirely in Shotgun Desktop.  Here's a quick walkthrough:
+
+1. Create a new project in Shotgun and navigate to it in Shotgun Desktop.  Click on the blue "Set Up Project" button to get moving:
+
+<center>
+<img src='images/setup_project.png' class='drop-shadow'>
+</center>
 
 ## Project Setup
 

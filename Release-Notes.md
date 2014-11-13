@@ -6,6 +6,9 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.4
 Misc minor adjustments and fixes.
 
+# v1.0.4
+Misc minor adjustments and fixes.
+
 - Fixed an issue causing Flame to fail to launch on linux if a system install of PySide was present.
 - Added logging to file and improved exception handling in UIs showing up outside Flame.
 - Added the ability to choose volume interactively at project setup.
@@ -19,6 +22,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

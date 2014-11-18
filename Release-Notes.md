@@ -6,16 +6,10 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.4
 Misc minor adjustments and fixes.
 
-# v1.0.4
-Misc minor adjustments and fixes.
-
 - Fixed an issue causing Flame to fail to launch on linux if a system install of PySide was present.
 - Added logging to file and improved exception handling in UIs showing up outside Flame.
 - Added the ability to choose volume interactively at project setup.
 - Added better version checks at startup to ensure a minimum version (2015.2) of Flame is being used.
-
-# v1.0.3
-UI Polish and tweaks.
 
 # v1.0.3
 UI Polish and tweaks.

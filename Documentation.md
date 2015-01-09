@@ -37,11 +37,11 @@ This will try to associate the user logged into the Flame machine with a user in
 `get_project_settings`
 This is where the main Flame settings are configured and the hook helps build the Flame project XML stream.  The following parameters *must* be supplied:
 
-* FrameWidth (e.g. "1280")
-* FrameHeight (e.g. "1080")
-* FrameDepth (16-bit fp, 12-bit, 12-bit u, 10-bit, 8-bit) 
-* FieldDominance (PROGRESSIVE, FIELD_1, FIELD_2)
-* AspectRatio (4:3, 16:9, or floating point value as string)
+* FrameWidth (e.g. `1280`)
+* FrameHeight (e.g. `1080`)
+* FrameDepth (`16-bit fp`, `12-bit`, `12-bit u`, `10-bit`, `8-bit`) 
+* FieldDominance (`PROGRESSIVE`, `FIELD_1`, `FIELD_2`)
+* AspectRatio (`4:3`, `16:9`, or floating point value as string)
 
 Proxy settings can also be supplied.  For more info, see the [Autodesk Wiretap SDK docs](http://images.autodesk.com/adsk/files/wiretap2011_sdk_guide.pdf)!
 

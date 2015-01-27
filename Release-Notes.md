@@ -4,7 +4,11 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.1.3
-Improved python detection for backburner jobs.
+The Shotgun Flame integration now supports 2015 Ext3 and the upcoming 2016 release.  
+
+- Added support for the new python and library structure in 2016
+- Improved python detection for backburner jobs
+- Improved support for detection of flame version numbers
 
 # v1.1.2
 Improved support for partial flame version numbers.
@@ -13,7 +17,7 @@ Improved support for partial flame version numbers.
 Added additional checks to make sure the executable exists.
 
 # v1.1.0
-Added support for Flame 2015.3 and 2016
+Added basic support for Flame 2015.3 and 2016
 
 # v1.0.6
 Fixed a bug which caused backburner jobs to fail for sequences with very long names.

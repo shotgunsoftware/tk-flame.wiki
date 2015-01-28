@@ -1,4 +1,4 @@
-## Technical Walkthrough Videos
+## In-depth Technical Walkthrough
 
 The best starting point if you want to install and start using the Flame integration is probably our *Technical Walkthrough* Videos. Below, you find a playlist with several videos, showing step by step how to install the Shotgun Desktop, set up a project and then run the Flame integration.
 

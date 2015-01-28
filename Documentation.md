@@ -1,3 +1,11 @@
+## Technical Walkthrough Videos
+
+The best starting point if you want to install and start using the Flame integration is probably our *Technical Walkthrough* Videos. Below, you find a playlist with several videos, showing step by step how to install the Shotgun Desktop, set up a project and then run the Flame integration.
+
+<iframe src="//fast.wistia.net/embed/playlists/7smdq4p76t?media_0_0%5BautoPlay%5D=false&media_0_0%5BcontrolsVisibleOnLoad%5D=false&theme=tab&version=v1&videoOptions%5BautoPlay%5D=true&videoOptions%5BvideoHeight%5D=400&videoOptions%5BvideoWidth%5D=640&videoOptions%5BvolumeControl%5D=true" allowtransparency="true" frameborder="0" scrolling="no" class="wistia_playlist" name="wistia_playlist" allowfullscreen mozallowfullscreen webkitallowfullscreen oallowfullscreen msallowfullscreen width="640" height="400"></iframe>
+
+The last section contains more technical in-depth information about configuration and hooks. If you  watch all of the videos, you should hopefully have a good sense of what the Flame integration can do and how you can connect it to the rest of your pipeline.
+
 ## Installation
 
 The Flame Engine relies on new integration hooks that were added in Flame 2015 Extension 2.  This version of Flame *must* be used in order for the Toolkit Flame Engine to function.  For more info on Flame 2015 Extension 2 (including how to get it), reach out to [Flame Support](http://knowledge.autodesk.com/search-result/caas/sfdcarticles/sfdcarticles/Contacting-Autodesk-Flame-or-Smoke-Customer-Support.html).

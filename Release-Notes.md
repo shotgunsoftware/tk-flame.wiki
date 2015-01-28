@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.0
+FPS Support and compatibility changes.
+
+*Details:*
+
+- Frame rate (FPS) is now supported by the project UI and project setup hook.
+- Removed a method which was returning misleading frame defaults.
+- Added a method to detect which xml preset version that the DCC expects.
+
+
 # v1.1.3
 The Shotgun Flame integration now supports 2015 Ext3 and the upcoming 2016 release.  
 
@@ -35,6 +45,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

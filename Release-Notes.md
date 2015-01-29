@@ -3,7 +3,7 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.2.0
+# v1.2.1
 FPS Support and compatibility changes.
 
 *Details:*
@@ -11,6 +11,9 @@ FPS Support and compatibility changes.
 - Frame rate (FPS) is now supported by the project UI and project setup hook.
 - Removed a method which was returning misleading frame defaults.
 - Added a method to detect which xml preset version that the DCC expects.
+
+**Note!** This release changes the behaviour around how in/out frame numbers are normalized prior to being 
+pushed to shotgun. Previously, the integration tried to normalize frame values in Flame that had been offset by an internal flame setting (usually set to `10:00:00.00`) but this is no longer the case. Instead, the values in Shotgun will appear exactly the way they appear in the conform view in Flame.
 
 
 # v1.1.3

@@ -20,9 +20,8 @@ pushed to shotgun. Previously, the integration tried to normalize frame values i
 
 
 # v1.1.3
-The Shotgun Flame integration now supports 2015 Ext3 and the upcoming 2016 release.  
+The Shotgun Flame integration updated for Flame compatibility.  
 
-- Added support for the new python and library structure in 2016
 - Improved python detection for backburner jobs
 - Improved support for detection of flame version numbers
 

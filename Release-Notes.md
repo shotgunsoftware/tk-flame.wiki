@@ -32,7 +32,7 @@ Improved support for partial flame version numbers.
 Added additional checks to make sure the executable exists.
 
 # v1.1.0
-Added basic support for Flame 2015.3 and 2016
+Updated Flame compatibility.
 
 # v1.0.6
 Fixed a bug which caused backburner jobs to fail for sequences with very long names.

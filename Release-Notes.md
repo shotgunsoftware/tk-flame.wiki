@@ -4,9 +4,8 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.3.5
-Fix a Flame issue when having a space in the Pipeline Configuration and Primary paths
+Fixed a Flame issue when having a space in the Pipeline Configuration and Primary paths
 
-*Details:*
 
 
 

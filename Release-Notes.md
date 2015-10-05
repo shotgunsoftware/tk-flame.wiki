@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.0
+**2015-Oct-05**
+
+Updated to support Flame 2016 Extension 1
+
+*Details:*
+
+- Updated flame export preset version to 6 for 2016.1 and above
+- Added support for a backburner manager parameter for 2016.1 and above. Adds a new parameter to the engine configuration which means the the Shotgun/Flame integration now supports remote render farms. This change required some internal bug fixes in Flame, so the new config option will be ignored on versions prior to 2016.1
+
+
 # v1.3.6
 **2015-Sep-08**
 
@@ -86,6 +97,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

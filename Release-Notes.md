@@ -8,15 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Support for proxy settings introduced in Flame 2016 Extension 1. Ability to run flame batch from a shot.
 
-# v1.5.1
-**2015-Nov-11**
-
-Support for proxy settings introduced in Flame 2016 Extension 1. Ability to run flame batch from a shot.
-
-# v1.5.0
-**2015-Nov-04**
-
-Support for proxy settings introduced in Flame 2016 Extension 1
 
 # v1.4.2
 **2015-Oct-08**

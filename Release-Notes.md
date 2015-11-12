@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.5.3
+**2015-Nov-12**
+
+Improved error reporting and legacy proxy handling.
+
 # v1.5.2
 **2015-Nov-12**
 
@@ -113,6 +118,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

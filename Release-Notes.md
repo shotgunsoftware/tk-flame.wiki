@@ -6,13 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.5.3
 **2015-Nov-12**
 
-Improved error reporting and legacy proxy handling.
-
-# v1.5.2
-**2015-Nov-12**
-
 Support for proxy settings introduced in Flame 2016 Extension 1. Ability to run flame batch from a shot.
-
 
 # v1.4.2
 **2015-Oct-08**

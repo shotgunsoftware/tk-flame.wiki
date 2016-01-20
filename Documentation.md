@@ -8,13 +8,13 @@ The last section contains more technical in-depth information about configuratio
 
 ## Installation
 
-The Flame Engine relies on new integration hooks that were added in Flame 2015 Extension 2.  This version of Flame *must* be used in order for the Toolkit Flame Engine to function.  For more info on Flame 2015 Extension 2 (including how to get it), reach out to [Flame Support](http://knowledge.autodesk.com/search-result/caas/sfdcarticles/sfdcarticles/Contacting-Autodesk-Flame-or-Smoke-Customer-Support.html).
+The Shotgun engine for Flame relies on new integration hooks that were added in Flame 2015 Extension 2.  This version of Flame *must* be used in order for the engine to function.  For more info on Flame 2015 Extension 2 (including how to get it), reach out to [Flame Support](http://knowledge.autodesk.com/search-result/caas/sfdcarticles/sfdcarticles/Contacting-Autodesk-Flame-or-Smoke-Customer-Support.html).
 
-The simplest way to get started with the Flame Engine is to set up a new test project with our example pipeline configuration. You can do this by launching the Shotgun Desktop, running the Project Setup for a new project and choosing the default Flame configuration (in the default configurations section).
+The simplest way to get started with the Shotgun engine for Flame is to set up a new test project with our example pipeline configuration. You can do this by launching the Shotgun Desktop, running the Project Setup for a new project and choosing the default Flame configuration (in the default configurations section).
 
 ## Flame Project Setup
 
-The Flame Engine also helps associate the Shotgun project with a Flame project, and creates it if need be.  This is key to the integration, as it ensures data from Flame gets associated with the right things in Shotgun.  As an added feature, the Flame engine provides functionality for managing the naming conventions of Flame projects as well as the other various settings for the project.
+The Shotgun engine for Flame also helps associate the Shotgun project with a Flame project, and creates it if need be.  This is key to the integration, as it ensures data from Flame gets associated with the right things in Shotgun.  As an added feature, the engine provides functionality for managing the naming conventions of Flame projects as well as the other various settings for the project.
 
 When Flame is launched via Shotgun for the first time, a Flame project creation UI will appear that lets the artist edit the usual settings from the standard Flame project creation screen:
 
@@ -53,4 +53,4 @@ This is where the main Flame settings are configured and the hook helps build th
 
 Proxy settings can also be supplied.  For more info, see the [Autodesk Wiretap SDK docs](http://images.autodesk.com/adsk/files/wiretap2011_sdk_guide.pdf)!
 
-To view the entire codebase for the project_setup hook, please see our [Github repo for the Flame Engine](https://github.com/shotgunsoftware/tk-flame/blob/master/hooks/project_startup.py). 
+To view the entire codebase for the project_setup hook, please see our [Github repo for the engine](https://github.com/shotgunsoftware/tk-flame/blob/master/hooks/project_startup.py). 

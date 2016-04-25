@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.5.9
+**2016-Apr-25**
+
+Compatibility adjustments to Flame 2017 preset logic.
+
 # v1.5.8
 **2016-Apr-18**
 
@@ -128,6 +133,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

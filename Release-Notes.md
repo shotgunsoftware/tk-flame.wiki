@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.7.0
+**2016-Aug-11**
+
+Registered commands now automatically appear on the menu.
+
 # v1.6.3
 **2016-Jul-15**
 
@@ -158,6 +163,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

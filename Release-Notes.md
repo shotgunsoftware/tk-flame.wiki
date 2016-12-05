@@ -8,25 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Minor fix
 
-# v1.7.6
-**2016-Nov-21**
-
-Minor fixes
-
-# v1.7.5
-**2016-Nov-17**
-
-Fix send to review with backburner
-
-# v1.7.4
-**2016-Nov-14**
-
-Minor fixes
-
-# v1.7.3
-**2016-Nov-07**
-
-Updated project switching and custom UI python hook.
 
 # v1.7.2
 **2016-Nov-03**

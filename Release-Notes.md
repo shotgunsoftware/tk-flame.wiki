@@ -17,7 +17,7 @@ Updated Flame icons and adding validation to see if Shotgun is disabled
 # v1.7.1
 **2016-Oct-26**
 
-Renaming python hooks files
+Renamed some of the hook files for better compatibility when running shotgun alongside other integrations.
 
 # v1.7.0
 **2016-Aug-11**

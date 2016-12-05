@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.7.7
 **2016-Nov-29**
 
-Minor fix
+A series of tweaks and fixes to allow the flame engine to be packaged in a plugin.
 
 
 # v1.7.2

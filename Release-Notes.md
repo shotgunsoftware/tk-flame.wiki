@@ -4,20 +4,9 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.7.9
-**2016-Dec-16**
-
-update version of tk-flame
-
-# v1.7.8
-**2016-Dec-12**
-
-
-
-# v1.7.7
-**2016-Nov-29**
+**2016-Dec-19**
 
 A series of tweaks and fixes to allow the flame engine to be packaged in a plugin.
-
 
 # v1.7.2
 **2016-Nov-03**

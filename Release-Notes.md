@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.8.0
 **2017-Jan-04**
 
-Send job to Backburner as effective user.
+Ensures that Backburner reads Toolkit settings and writes logs in the home folder.
 
 # v1.7.9
 **2016-Dec-19**

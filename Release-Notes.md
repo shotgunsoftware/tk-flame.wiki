@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Added setup directory and group selection in project creation UI.
 
-# v1.8.3
-**2017-Mar-29**
-
-Added setup directory and group selection in project creation UI.
-
 # v1.8.2
 **2017-Jan-23**
 

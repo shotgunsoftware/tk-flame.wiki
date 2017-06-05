@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Adds automatic software scanning logic and interfaces.
 
-# v1.9.0
-**2017-Jun-05**
-
-Adds automatic software scanning logic and interfaces.
-
 # v1.8.7
 **2017-Apr-06**
 

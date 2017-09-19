@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.9.6
 **2017-Sep-14**
 
-
+Fix Flame executable detection on Mac OS
 
 # v1.9.5
 **2017-Aug-28**

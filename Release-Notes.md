@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.11.0
+**2017-Nov-08**
+
+tk-multi-publish2/tk-multi-loader2 hooks implementation
+
 # v1.10.0
 **2017-Oct-24**
 
@@ -268,6 +273,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

@@ -10,7 +10,7 @@ Fixes for how classic sgtk integration Flame projects are treated when launching
 
 *Details:*
 
-- Only warns the user if crossing SG project bounds on Flame proj switch.
+- Only warns the user if crossing SG project bounds on Flame project switch.
 - When launching in classic mode, we link the flame and sg projects in the same way that the Flame sgtk plugin does. This means that Classic toolkit projects won't trigger Flame's project connect dialog to pop up when loaded from a standalone (not launched from SG Desktop) Flame launch.
 
 # v1.11.3

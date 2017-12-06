@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.11.4
+**2018-Dec-06**
+
+Fixes for how classic sgtk integration Flame projects are treated when launching Flame using the bundled sgtk plugin-based integration.
+
+*Details:*
+
+- Only warns the user if crossing SG project bounds on Flame proj switch.
+- When launching in classic mode, we link the flame and sg projects in the same way that the Flame sgtk plugin does. This means that Classic toolkit projects won't trigger Flame's project connect dialog to pop up when loaded from a standalone (not launched from SG Desktop) Flame launch.
+
 # v1.11.3
 **2017-Nov-08**
 

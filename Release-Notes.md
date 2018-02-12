@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.11.6
+**2018-Feb-12**
+
+Multiple small fixes.
+
+*Details:*
+
+Multiple small fixes.
+
+
 # v1.11.5
 **2018-Jan-19**
 
@@ -303,6 +313,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

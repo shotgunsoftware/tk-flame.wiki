@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.12.0
+**2018-Mar-06**
+
+Treats OS X the same as Linux for Software launcher paths.
+
+*Details:*
+
+We now launch all Flame family products from the startApplication executable, regardless of whether we're on Linux or OS X. This resolves a launcher problem on OS X from a classic config, which would bail out with path parsing problems, and then also wouldn't be able to find the bundled python executable.
+
 # v1.11.7
 **2018-Feb-28**
 

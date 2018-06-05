@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.13.1
+**2018-Jun-05**
+
+Upgrade tk-core / Support write file node render without shot entity
+
 # v1.13.0
 **2018-May-17**
 
@@ -347,6 +352,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

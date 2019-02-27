@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.14.8
+**2019-Feb-27**
+
+Do not use multiple server if shared backburner tmp is /tmp
+
 # v1.14.7
 **2018-Nov-20**
 
@@ -407,6 +412,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 

@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.16.2
+**2021-Mar-19**
+
+Enable shotgun command line jobs in backburner if available
+
 # v1.16.1
 **2021-Feb-26**
 
@@ -467,6 +472,8 @@ UI Polish and tweaks.
 
 # v1.0.2
 First official release of the Shotgun Flame integration.
+
+
 
 
 
